@@ -1,0 +1,12 @@
+{
+  "name": "dragy-ble-client",
+  "version": "0.1.0",
+  "description": "Unofficial Dragy BLE protocol decoder and transport-independent client",
+  "private": true,
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node examples/mock.js"
+  }
+}
